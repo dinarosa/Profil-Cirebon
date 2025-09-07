@@ -1,0 +1,136 @@
+body {
+  font-family: 'monsterrat',  sans-serif;
+  margin: 0;
+  padding: 0;
+  font-size: small;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+main {
+  padding: 20px;
+  display: flex;
+  gap: 1.5rem;
+}
+
+h2, h3 {
+  color: #ffcc00;
+}
+
+aside {
+ flex: 1;
+}
+
+footer {
+  padding: 10px;
+  color: #faf9f9;
+  background-color: #ffcc00;
+}
+
+nav {
+    position: sticky;
+    text-align: center;
+    top: 0;
+    background-color: #fbc104;
+    padding: 5px;
+    border-top:2px double white ;
+}
+
+nav a {
+  font-size: 15px;
+  font-weight: 400;
+  text-decoration: none;
+  color: white;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: rgb(8, 132, 86);
+  font-weight: bold;
+  border-radius: 25%;
+  padding: 2px;
+  margin: 2px;
+  content: 3px;
+}
+
+nav ul {
+  padding-inline: 4rem ;
+  
+  display: flex;
+  gap: 2rem;
+}
+
+.profile-header {
+  text-align: center;
+}
+
+.image-size {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.cirkot {
+  width: 200px;
+}
+
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+  padding: 20px;
+}
+
+.jumbotron {
+    font-size: 16px;
+    padding: 45px;
+    text-align: center;
+    color: white;
+    background-image: url('bbc.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+  
+
+nav li {
+  list-style-type: none;
+  text-align: center;
+}
+
+@media screen and (max-width : 1200px)  {
+  main {
+    flex-flow: column nowrap;
+  }
+  main aside {
+    align-self: center;
+  }
+}
+
+@media screen and (max-width : 750px) {
+  nav ul {
+    justify-content: center;
+  }
+  main aside {
+    align-self: stretch;
+  }
+}  
+
+header {
+  display: inline;
+  text-align: center;
+}
+
+aside {
+  flex: 1;
+}
+
+#content {
+  flex: 5;
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 1rem 2rem;
+}
